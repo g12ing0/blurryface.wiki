@@ -1,0 +1,1 @@
+It is said Abraham Lincoln took his life to make sure the union was preserved by sacrifice though a media campaign of murder.
